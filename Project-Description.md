@@ -1,4 +1,4 @@
-This section describes the work I did to create a library for the SpeakJet.  The [getting started](getting_started_guid.md) page describes how to connect the SpeakJet with the Arduino as well as how to use the library in your own sketches.
+This section describes the work I did to create a library for the SpeakJet.  The [getting started](getting_started_guide.md) page describes how to connect the SpeakJet with the Arduino as well as how to use the library in your own sketches.
 
 ## Original Code Base
 The Original Code base of the SpeakJet chip consists of a dicionary of words and an demo sketch for playing hard coded phrases.  The dicionary of words is formatted as a list of key-value pairs in plain text where the keys are a given word and the values are a list of commands to produce the word with the SpeekJet chip.  The demo sketch from Sparkfun is for an arduino shield with the SpeakJet chip on it called the 'voice box'.  The sketch requires that the SpeakJet chip is connected the way same way it is on the voice box.
