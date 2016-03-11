@@ -1,4 +1,3 @@
-# Project Description
 This section describes the work I did to create a library for the SpeakJet.  The [getting started](getting_started_guid.md) page describes how to connect the SpeakJet with the Arduino as well as how to use the library in your own sketches.
 
 ## Original Code Base
