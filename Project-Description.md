@@ -6,7 +6,7 @@ The Original Code base of the SpeakJet chip consists of a dicionary of words and
 The SpeakJet seems to be designed for interfacing with a PC rather than a microcontroller given that the example software provieded by the manufacure is exclusevly for windows.  The only arduino code provided is for the voice box shield, which has been retired by Sparkfun.  Because no usefull code base existed for arduino I decided to create a simple library that will make producing phrases easier.  My library has a few H files named speakjetLib.h, pinout.h, commands.h and wordCmds.h.  Below is a description of each file.
 
 ### speakjetLib.h
-This file just includes the other files so only one #include statement is needed in the arduino sketch.  The statement `#include speakjetLib.h` should be placed near the top of your sketch.
+This file just includes the other files so only one #include statement is needed in the arduino sketch.  The statement `#include speakjetLib.h` should be placed near the top of your sketch to use this library.
 
 ### pinout.h
 This file defines the connections between the Arduino and the SpeakJet.  There is a #define statement for each connection. These some of these values cam be changed to fit a user's needs.
