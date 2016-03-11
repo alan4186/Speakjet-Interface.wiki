@@ -4,6 +4,8 @@ A repository for my ECE387 (embedded systems) midterm at Miami University
 
 ## Table of Contents
 
-- [Project Proposal](project_proposal.md)
+- [Project Description](project description)
 
-- [Sources Cited](sources.md)  
+- [Getting Started Guide](getting started guide)
+
+- [Sources Cited](sources)  
