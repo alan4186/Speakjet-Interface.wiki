@@ -38,8 +38,6 @@ This is a simple function that will pull the SpeakJet's reset pin (defined in pi
 ## The Hardware
 The SpeakJet has several interrupt or 'Event' pins that can be used to play predetermined phrases. My project does not use these pins because the number of I/O pins on the Arduino is limited and the same functionality can be achieved with the serial port.  All of the 'Event' pins are grounded in the following pictures and diagrams.  The SpeakJet has a few outputs that indicate the status of the device, including ready, speaking and buffer half full pins.  The ready pin is the only pin that the Arduino must read to determine if a command can be sent.  The buffer half full pin can be used instead of the ready pin.  In my experience the ready pin and the buffer half full pin were were always inverted with respect to one another so I only read one of them.  For this project, the Arduino did not need to know if the SpeakJet was speaking so that pin was not read by the program.  A complete hookup diagram for the 'midterm-demo' sketch can be seen below:
 
-
-[diagram]
-
+![SpeakJet hookup guide](https://github.com/alan4186/Speakjet-Interface/blob/master/images/breadboard.png)
 
 The SpeakJet's data sheet recommends connecting the audio output of the SpeakJet to a two pole low pass filter to remove noise.  The audio signal will need amplification if the filter is used.  The circuit in the diagram above works ok, although there is signal degradation that occurs because of the poor connections made in the breadboard.  Using headphones instead of a speaker can make the un-amplified signal easier to hear.
