@@ -11,5 +11,5 @@ A repository for my ECE387 (embedded systems) midterm at Miami University
 - [Sources Cited](sources)  
 
 
-A picture of my project.  To hear the SpeakJet speak, see the [video](https://youtu.be/ACa1xIe-7F0) of it on youtube.
+Below is a picture of my project.  To hear the SpeakJet speak, see the [video](https://youtu.be/ACa1xIe-7F0) of it on youtube.
 ![Picture of demo](https://github.com/alan4186/Speakjet-Interface/blob/master/images/pictureOfDemo.jpg)
