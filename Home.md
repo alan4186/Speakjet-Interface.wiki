@@ -1,5 +1,5 @@
 # Speakjet-Interface
-A repository for my ECE387 (embedded systems) midterm at Miami University.  The code I have written is in the midterm demo folder.
+A repository for my ECE387 (embedded systems) midterm at Miami University.  The code I have written is in the [midterm-demo](https://github.com/alan4186/Speakjet-Interface/tree/master/midterm-demo) folder.
 
 
 ## Table of Contents
